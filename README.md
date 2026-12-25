@@ -1,4 +1,4 @@
-# Devigram Academy — Institutional Platform 3.0
+# Devigram Academy — Institutional Platform 4.0
 
 Production website: https://www.devigram.com/
 
@@ -44,4 +44,9 @@ CRM and authenticated production admin portal remain unconnected. No
 guaranteed placement or fabricated institutional endorsement is represented.
 
 Previous production release is recoverable through Git history (commit
-1be969b0da44e436a21c664e8441f411b6cbe6be).
+04309325023ded8e3ff94dacd54881496f359dfa).
+
+## Evidence and industry ecosystem
+Google Cloud partner status is founder-declared; display the approved partner badge only once the exact Google-issued asset is supplied. Other named companies are examples of relevant technologies and career destinations, not verified hiring partners. Icons sourced from Simple Icons (v11.15 and v16.41) and SVG Logos via Iconify (v1.2.21); trademarks remain with their respective owners.
+
+See REVIEW-PUBLISHING.md for the 10-expert/10-student library publishing workflow and consent requirements. The static site has no public upload endpoint; authorized repository editors publish entries.
