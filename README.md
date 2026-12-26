@@ -1,4 +1,4 @@
-# Devigram Academy — Institutional Platform 4.1
+# Devigram Academy — Institutional Platform 4.2
 
 Production website: https://www.devigram.com/
 
@@ -53,3 +53,5 @@ See REVIEW-PUBLISHING.md for the 10-expert/10-student library publishing workflo
 
 ## 2027 indicative tuition and scholarship update
 Annual listed tuition: B.Tech CSE ₹395,000; MBA ₹375,000; BBA ₹285,000; BCA ₹200,000. Maximum programme-specific scholarships: ₹70,000; ₹75,000; ₹85,000 respectively. Effective annual tuition after a full award: ₹325,000; ₹300,000; ₹200,000. BCA unchanged. Annual award, approval and renewal must be confirmed in writing; listed rates are not represented as historical prices or approved MoU amendments.
+
+- Programme development: proposed flagship B.Tech CSE AI & Data Science (SAS collaboration, Google Cloud and Microsoft certification pathways); IoT & AI under evaluation. B.Sc. Biotechnology with proposed SAS integration is an interest-only page outside the 300-seat target. No fee, intake or credentials are represented as approved for the proposed biotechnology programme.
