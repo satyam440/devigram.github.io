@@ -1,4 +1,4 @@
-# Devigram Academy — Institutional Platform 4.0
+# Devigram Academy — Institutional Platform 4.1
 
 Production website: https://www.devigram.com/
 
@@ -50,3 +50,6 @@ Previous production release is recoverable through Git history (commit
 Google Cloud partner status is founder-declared; display the approved partner badge only once the exact Google-issued asset is supplied. Other named companies are examples of relevant technologies and career destinations, not verified hiring partners. Icons sourced from Simple Icons (v11.15 and v16.41) and SVG Logos via Iconify (v1.2.21); trademarks remain with their respective owners.
 
 See REVIEW-PUBLISHING.md for the 10-expert/10-student library publishing workflow and consent requirements. The static site has no public upload endpoint; authorized repository editors publish entries.
+
+## 2027 indicative tuition and scholarship update
+Annual listed tuition: B.Tech CSE ₹395,000; MBA ₹375,000; BBA ₹285,000; BCA ₹200,000. Maximum programme-specific scholarships: ₹70,000; ₹75,000; ₹85,000 respectively. Effective annual tuition after a full award: ₹325,000; ₹300,000; ₹200,000. BCA unchanged. Annual award, approval and renewal must be confirmed in writing; listed rates are not represented as historical prices or approved MoU amendments.
